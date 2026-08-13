@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@theme {
+    --font-display: "Fraunces", serif;
+    --font-serif: "Literata", serif;
+    --font-mono: "JetBrains Mono", monospace;
+
+    --color-paper: #F7F5EF;
+    --color-ink: #211F1A;
+    --color-moss: #5B6B4F;
+    --color-moss-dark: #46543E;
+    --color-gold: #B8863B;
+    --color-line: #E2DFD3;
+}
